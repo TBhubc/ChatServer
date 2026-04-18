@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/muduotxt.dir/test_muduo_serve.cpp.o -o muduotxt   -L/home/ytb/code/projects/chat_server_exe/muduo/muduo_install/lib  -Wl,-rpath,/home/ytb/code/projects/chat_server_exe/muduo/muduo_install/lib -lmuduo_net -lmuduo_base -lpthread 
